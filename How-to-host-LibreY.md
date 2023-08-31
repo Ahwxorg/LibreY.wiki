@@ -5,7 +5,7 @@ These instructions are for Debian GNU/Linux but it should be similar on all GNU/
 Install the packages
 
 ```sh
-sudo apt install php php-fpm php-dom php-curl nginx git
+sudo apt install php php-fpm php-dom php-curl php-apcu nginx git
 ```
 
 Clone LibreY
